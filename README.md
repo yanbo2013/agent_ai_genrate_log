@@ -1,2 +1,8 @@
-# agent_ai_genrate_log
-一个用git log生成周报的agent，使用了大模型技术
+# 周报生成器
+
+一个从 Git 提交记录自动生成结构化周报的工具。
+
+## 安装
+
+```bash
+pip install -r requirements.txt
