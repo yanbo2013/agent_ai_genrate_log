@@ -8,6 +8,21 @@
 pip install -r requirements.txt
 ```
 ## 使用
+1.设置openai API key：
+临时生效
+```bash
+export OPENAI_API_KEY="<YOUR_DASHSCOPE_API_KEY>"
+export OPENAI_BASE_URL="https://dashscope.aliyuncs.com/compatible-mode/v1"
+```
+永久生效
+```bash
+printf '\nexport OPENAI_API_KEY="<YOUR_DASHSCOPE_API_KEY>"\nexport OPENAI_BASE_URL="https://dashscope.aliyuncs.com/compatible-mode/v1"\n' >> ~/.zshrc
+source ~/.zshrc
+```
+验证是否生效
+```bash
+python3 -c "import os; print('OPENAI_API_KEY:', 'SET' if os.getenv('OPENAI_API_KEY') else 'NOT_SET'); print('OPENAI_BASE_URL:', os.getenv('OPENAI_BASE_URL') or 'NOT_SET')"
+```
 
 ```bash
 python generate_report.py --repo /path/to/repo --days 7 --output weekly_report_20260331.md
