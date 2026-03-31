@@ -6,3 +6,30 @@
 
 ```bash
 pip install -r requirements.txt
+```
+## 使用
+
+```bash
+python generate_report.py --repo /path/to/repo --days 7 --output weekly_report_20260331.md
+参数说明
+--repo: Git 仓库路径（默认当前目录）
+--days: 回顾天数（默认 7 天）
+--output: 输出文件名（默认 weekly_report_YYYYMMDD.md）
+--model: 使用的 LLM 模型（默认 gpt-4）
+```
+## 示例
+```bash
+python generate_report.py --repo ~/projects/myproject --days 5 --output my_weekly_report.md
+```
+---
+
+### ✅ 步骤 5：编写 `example_usage.sh`
+
+```bash
+#!/bin/bash
+
+# 示例用法
+python generate_report.py \
+  --repo ~/projects/myproject \
+  --days 7 \
+  --output weekly_report_20260331.md
